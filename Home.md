@@ -1,3 +1,5 @@
+# Introduction
+
 This package contains all the files (firmware code, python scripts, java pc gui) for the WINC1500 Secure Wi-Fi Board
 
 The WINC1500 Secure Wi-Fi Board is controlled by an SAML21G18B host MCU. It is equipped with a WINC15x0 IEEE 802.11 b/g/n network controller, an ATECC608A CryptoAuthentication™ device, an MCP73833 Li-Ion/Li-Po charge management controller, a MIC5317 High PSRR LDO, BME280 environment sensor, VEML6030 light sensor and BHI160 motion sensor.
