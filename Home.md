@@ -9,3 +9,8 @@ This firmware of Secure Wi-Fi Board connect to AWS IoT, update the sensor, LED a
 1. [Hardware Setup](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/Hardware-Setup)
 1. [Firmware Setup](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/Firmware-Setup)
 1. [AWS Provision Setup](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/AWS-Provision-Setup)
+1. [AWS Setup](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/AWS-Setup)
+   1. [AWS IoT](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/AWS-Setup)
+   1. [Amazon Cogito](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/AWS-Setup)
+   1. [Amazon Dynamodb](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/AWS-Setup)
+   1. [Amazon Lambda](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/AWS-Setup)
