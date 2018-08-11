@@ -1,4 +1,4 @@
-Application firmware and boot-loader is loaded to the board by default.
+Application firmware and boot-loader is loaded to the board for Master Conference 2018 by default. The board is provisioned to Microchip AWS IoT and able to work with "Microchip Sensor Board" Alexa skill. 
 
 Boot-loader allow user to upgrade the MCU firmware through USB port. Boot-loader mode is triggered by press and hold SW1 during power on. SAM-BA V2.18 PC GUI is used to load a firmware to the board through USB port If USB firmware upgrade is not needed, user can use Atmel-ICE Debugger to load firmware to the board directly without using SAM-BA V2.18
 
