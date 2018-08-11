@@ -1,3 +1,5 @@
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/003-board-icon.png)
+
 # Getting Started
 
 1. [Hardware Setup](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/Hardware-Setup)
