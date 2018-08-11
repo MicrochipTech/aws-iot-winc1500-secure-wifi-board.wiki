@@ -1,5 +1,17 @@
 
-**Java**
+# **SAM-BA V2.18**
+This is a GUI tool to program the firmware to the board through USB port.
+PC need to install SAM-BA V2.18 (boot-loader GUI tool) to program firmware with boot-loader. The installation file can be download from below URL: https://www.microchip.com/developmenttools/ProductDetails/atmel%20sam-ba%20in-system%20programmer
+
+After install SAM-BA V2.18, you need to configure the GUI by below steps to make it work with the WINC1500 Secure Wi-Fi Board:
+
+1. Cope the folder [saml21_wsenbrd](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/sam-ba)\ to C:\Program Files (x86)\Atmel\sam-ba_2.18\tcl_lib
+
+1. rename the boards.tcl to boards_old.tcl in C:\Program Files (x86)\Atmel\sam-ba_2.18\tcl_lib
+
+1. copy boards.tcl in folder [sam-ba](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/sam-ba) to C:\Program Files (x86)\Atmel\sam-ba_2.18\tcl_lib
+
+# **Java**
 
 **Java SE Runtime Environment (JRE) 8** need to be installed to run the Java PC application. Go to following URL to find installer:\
 http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html
@@ -7,7 +19,7 @@ http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.h
 **Java SE Development Kit (JDK) 8** need to be installed to compile the Java PC application. Go to following URL to find installer:\
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-**Python 3.6.x**
+# **Python 3.6.x**
 
 User need to use python scripts to provision the Secure Wi-Fi Board to the network and provision the board to the user account. User can view the Python scripts to see the detailed steps involved. Go to following URL to find installer:
 https://www.python.org/downloads/release/python-366/ \
