@@ -7,7 +7,7 @@ Folder [mcu-firmware/](https://github.com/MicrochipTech/aws-iot-winc1500-secure-
 **saml21g18b_sensor_board_demo_ECC.atsln** - This is the project used to perform ECC608 configurion for AWS provision
 **saml21g18b_sensor_board_demo_JITR.atsln** - This is the project for the demo application. Board running this firmware connect to AWS IoT, publish and subscribe AWS Shadow Topics
 
-If the board did not provision to AWS IoT or you want to provision the board to other AWS IOT account, you need to program  project saml21g18b_sensor_board_demo_ECC.atsln to the board first. Running some python scripts to generate private key and device certificate and store to ECC608 on the board. And then program saml21g18b_sensor_board_demo_JITR.atsln project to run the demo application. You can go to XX for more details.
+If the board did not provision to AWS IoT or you want to provision the board to other AWS IOT account, you need to program  project saml21g18b_sensor_board_demo_ECC.atsln to the board first. Running some python scripts to generate private key and device certificate and store to ECC608 on the board. And then program saml21g18b_sensor_board_demo_JITR.atsln project to run the demo application. You can go to [AWS Provision Setup](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/AWS-Provision-Setup) for more details.
 
 
 > The starting address of Application firmware is 0x2000 in current project and the boot-loader is 0x0.
