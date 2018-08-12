@@ -7,7 +7,7 @@ The WINC1500 Secure Wi-Fi Board is controlled by an SAML21G18B host MCU. It is e
 This firmware of Secure Wi-Fi Board connect to AWS IoT, update the sensor, LED and button status to AWS IoT Shadow. The board is working with Alexa custom skill. User can speak to Echo dot to control the LED, GPIO of board and get the LED, buttons and sensor data.
 
 Application firmware and boot-loader is loaded to the board for Master Conference 2018 by default. The board is provisioned to Microchip AWS IoT account and able to work with "Microchip Sensor Board" Alexa skill.\
-If you want to customize the firmware to connect the board to your AWS account, you need to go through below steps.
+If you want to customize the firmware to connect the board to your AWS account, or work with your Alexa skill,  you need to go through below steps.
 
 # Getting Started
 
