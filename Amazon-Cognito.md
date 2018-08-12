@@ -9,7 +9,7 @@ Below is the Step to set up Amazon Cognito:
 5) Click on "Create pool" to create the user pool
 4) Select "App clients" in the left panel and click on "Add an app client" in the right panel to create App Client "WiFISecureBoardForJavaApp" in the User Pool just created
 5) Ensure untick Generate client secret and click on "Create app client"
-6) In "App client settings" of "WiFISecureBoardForJavaApp", tick "Cognito User Pool", Input "http://microchip.com" in "Callback URL". Also tick "Authorization code grant", "phone", "email", "openid"
+6) In "App client settings" of "WiFISecureBoardForJavaApp", tick "Cognito User Pool", Input "https://www.microchip.com/wwwproducts/en/ATWINC1500" in "Callback URL". Also tick "Authorization code grant", "phone", "email", "openid"
 7) Click on "Save changes"
 7) Create Another App Client "WiFISecureBoardForAlexa"
 8) Ensure tick "Generate client secret" when create App Client
