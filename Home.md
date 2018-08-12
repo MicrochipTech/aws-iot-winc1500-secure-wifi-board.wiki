@@ -21,3 +21,5 @@ If you want to customize the firmware to connect the board to your AWS account, 
    1. [Amazon Lambda](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/Amazon-Lambda)
 1. [Alexa Skill Setup](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/Alexa-Skill-Setup)
 1. [AWS Provision Setup](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/AWS-Provision-Setup)
+1. [Java PC GUI Setup](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/Java-PC-GUI-Setup)
+1. [Run Demo](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/wiki/Run-Demo)
