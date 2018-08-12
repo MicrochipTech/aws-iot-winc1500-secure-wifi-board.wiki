@@ -13,3 +13,6 @@ Steps:
 	- Select "Upload a .ZIP file" at "Code entry type"
 	- Select \lambda-function\alexa-smart-home-skill\alexa-smart-home-skill.zip and upload
 6. Add triggers "Alexa Skill Kit", and fill in the skill ID
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/004-lambda-for-alexa-conf-1.png)
+7. Fill in the skill ID and enable the skill in skill configuration
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/005-lambda-for-alexa-conf-2.png)
