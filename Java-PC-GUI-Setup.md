@@ -25,3 +25,4 @@ REGION=<Cognito_User_Pool_Region>
 3. Java execution file will be generate to target/Secure-WiFi-Board-CognitoUI-1.0-jar-with-dependencies.jar and copy to folder [ProvisionScripts](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/ProvisionScripts)\
 4. To run the Java execution file, go to folder [ProvisionScripts](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/ProvisionScripts)\ and input command "java -jar Secure-WiFi-Board-CognitoUI-1.0-jar-with-dependencies.jar"
 5. Below screen is shown:\
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/015-java-gui-pic1.png)
