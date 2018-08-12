@@ -15,5 +15,5 @@ Steps:
 6. Add triggers "Alexa Skill Kit" like below screen:
 ![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/004-lambda-for-alexa-conf-1.png)
 
-7. Fill in the skill ID and enable the skill in skill configuration
+7. Fill in the skill ID and enable the skill in skill configuration (Skill ID can be found in Alexa Skill configuration page https://developer.amazon.com/alexa)
 ![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/005-lambda-for-alexa-conf-2.png)
