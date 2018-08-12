@@ -32,15 +32,17 @@ There are 2 method to program application firmware to board. One method is progr
 
 1. Select the correct port for the connection on the GUI
 
-1. Select "saml21_wsenbrd" for the board
-
+1. Select "saml21_wsenbrd" for the board\
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/011-samba-image-1.png)
 1. Click "Connect"
 
 1. In Tab "Flash", set the Address to 0x2000
 
 1. In Tab "Flash", select the firmware bin file in "Send File Name"
 
-1. Click "Send File"
+1. Click "Send File"\
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/012-samba-image-2.png)
+
 
 **Method 2: Programming with Atmel ICE tool**\
 (If user use Atmel ICE to program the application to the board, starting address is need to be set back to 0)
@@ -51,9 +53,18 @@ There are 2 method to program application firmware to board. One method is progr
 1. Select Atmel ICE at the tools, click on "Apply"
 
 # **Programming Procedure of Boot-loader**
-User can use Atmel ICE programming tool to program the firmware the board
+User can use Atmel ICE programming tool to program the boot-loader the board
 1. Connect Atmel ICE to the board like below photo
 
 1. Launch Atmel Studio, select Tools -> Device Programming
 
 1. Select Atmel ICE at the tools, click on "Apply"
+
+# **Debug UART Console**
+MCU Debug UART bus  and WINC1500 Debug UART bus are connect to J9 connector.\
+The circuit is as below:\
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/013-debug-uart-image.png)
+
+User can use a USB-to-UART converter to connect PC and the board Debug UART to capture MCU log or WINC1500 log.
+[TeraTerm](https://ttssh2.osdn.jp/index.html.en) can be run on PC to capture the log.
+Baud rate is 115200
