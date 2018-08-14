@@ -50,7 +50,13 @@ There are 2 method to program application firmware to board. One method is progr
 
 1. Launch Atmel Studio, select Tools -> Device Programming
 
-1. Select Atmel ICE at the tools, click on "Apply"
+1. Select "Atmel-ICE" as "Tool" and "ATSAML21G18B" as "Device"
+
+1. click on "Apply"
+
+1. Select "Memories" and the application firmware in "Flash"
+
+1. Click "Program"
 
 # **Programming Procedure of Boot-loader**
 User can use Atmel ICE programming tool to program the boot-loader the board
@@ -58,7 +64,15 @@ User can use Atmel ICE programming tool to program the boot-loader the board
 
 1. Launch Atmel Studio, select Tools -> Device Programming
 
-1. Select Atmel ICE at the tools, click on "Apply"
+1. Select "Atmel-ICE" as "Tool" and "ATSAML21G18B" as "Device"
+
+1. click on "Apply"
+
+1. Select "Memories" and the boot-loader firmware (SAM-BA_MONITOR_ROMLESS.ELF) in "Flash"
+
+1. Click "Program"
+
+
 
 # **Debug UART Console**
 MCU Debug UART bus  and WINC1500 Debug UART bus are connect to J9 connector.\
