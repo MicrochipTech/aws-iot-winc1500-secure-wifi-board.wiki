@@ -46,7 +46,8 @@ There are 2 method to program application firmware to board. One method is progr
 
 **Method 2: Programming with Atmel ICE tool**\
 (If user use Atmel ICE to program the application to the board, starting address is need to be set back to 0)
-1. Connect Atmel ICE to the board like below photo
+1. Connect Atmel ICE to the board like below photo\
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/018-atmel-ice-program-pic-3.png)
 
 1. Launch Atmel Studio, select Tools -> Device Programming
 
@@ -55,12 +56,14 @@ There are 2 method to program application firmware to board. One method is progr
 1. click on "Apply"
 
 1. Select "Memories" and the application firmware in "Flash"
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/017-atmel-ice-program-pic-2.png)
 
 1. Click "Program"
 
 # **Programming Procedure of Boot-loader**
 User can use Atmel ICE programming tool to program the boot-loader the board
-1. Connect Atmel ICE to the board like below photo
+1. Connect Atmel ICE to the board like below photo\
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/018-atmel-ice-program-pic-3.png)
 
 1. Launch Atmel Studio, select Tools -> Device Programming
 
@@ -69,6 +72,7 @@ User can use Atmel ICE programming tool to program the boot-loader the board
 1. click on "Apply"
 
 1. Select "Memories" and the boot-loader firmware (SAM-BA_MONITOR_ROMLESS.ELF) in "Flash"
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/016-atmel-ice-program-pic-1.png)
 
 1. Click "Program"
 
