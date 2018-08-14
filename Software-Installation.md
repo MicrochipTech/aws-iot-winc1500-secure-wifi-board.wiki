@@ -1,3 +1,5 @@
+You need to install below software/ tools before perform any configuration:
+
 # **Atmel Studio 7**
 Atmel Studio 7 is need to be installed to compile the firmware project files in folder mcu-firmware/
 The installation file can be downloaded from below:
