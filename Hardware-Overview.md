@@ -25,3 +25,15 @@ The WINC1500 Secure Wi-Fi Board is controlled by an SAML21G18B host MCU. It is e
     * 	Temperature 
     * 	Humidity 
     * 	Pressure 
+
+**Power supply** \
+The board can be powered up by USB power or TR14500 lithium (3.7V) battery.\
+Jumper J6 is used to select the power source.\
+
+Short the jumper in red circle below for USB power\
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/037-power-supply-pic-1.png)
+
+Short the jumper in blue circle below for lithium battery source. Lithium battery can be charged up by USB power. LD1 show the charging status.\
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/038-power-supply-pic-2.png)  ![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/039-charging-led-color-table.png) 
+
+**CAUTION: Overcharging is not recommended as the package does not include the rechargeable battery and the board does not undergo the overcharging test.**
