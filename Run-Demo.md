@@ -98,3 +98,4 @@ NOTE:  You only need to say “Alexa” to prefix opening the sensor board.  Thi
 
 **Voice Command List**
 
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/036-demo-pic-12.png)
