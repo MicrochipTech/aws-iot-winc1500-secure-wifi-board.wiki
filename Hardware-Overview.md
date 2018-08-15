@@ -18,10 +18,10 @@ The WINC1500 Secure Wi-Fi Board is controlled by an SAML21G18B host MCU. It is e
 * 	Program/ Debug Interface: SWD or USB port
 * 	Sensor 
 * 	Motion Sensor (BHI160) 
-* 	Accelerometer 
-* 	Gyro 
+    * 	Accelerometer 
+    * 	Gyro 
 * 	Light Sensor (VEML6030) 
 * 	Environment Sensor(BME280) 
-* 	Temperature 
-* 	Humidity 
-* 	Pressure 
+    * 	Temperature 
+    * 	Humidity 
+    * 	Pressure 
