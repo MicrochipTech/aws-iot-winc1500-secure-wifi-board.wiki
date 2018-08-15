@@ -1,19 +1,26 @@
+To run the demo, below steps are include:
+* Create User Account and Configure the Board 
+* Network Provision
+* Set up Alexa on Amazon Echo Dot
+* Enable Skill
+* Control and Monitor the Secure WiFi Board Using Voice Commands With Your Echo Dot
+
 # Create User Account and Configure the Board 
 1. Open command prompt in Windows, navigate to the directory of the Java PC Application that downloaded from the previous section
 
 1. Run the following command:
 Java -jar Secure-WiFi-Board-CognitoUI-1.0-jar-with-dependencies.jar 
-Below screen is shown:
+Below screen is shown:\
 ![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/019-demo-pic-1.png)
 
-1. Before signing in, a new user will need to sign up an account by clicking the Sign-Up Button, UI show the Sign-Up Form as below
+1. Before signing in, a new user will need to sign up an account by clicking the Sign-Up Button, UI show the Sign-Up Form as below\
 ![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/020-demo-pic-2.png)
 
 1. Fill in the User name, Password (8 characters min), email and phone number. Click Sign Up Button.
 (Phone number must start with a plus (+) sign, followed immediately by the country code, for example, +14325551212.)
 
 1. OTP code will be send to the email. Input the OTP in below UI.
-“OTP validation is successful” is shown if the OTP code is correct
+“OTP validation is successful” is shown if the OTP code is correct\
 ![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/021-demo-pic-3.png)
 
 1. After you have successfully signed up, click the close button (X) in the upper right corner
