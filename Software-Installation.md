@@ -60,5 +60,5 @@ Right-click on 'Command Prompt (CMD)' and select 'Run as Administrator' \
 ![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/035-software-installation-pic-6.png)
 
  
-In command prompt, navigate to the directory and run the following command:
-pip install –r requirements.txt
+In command prompt, navigate to the directory and run the following command:\
+**pip install –r requirements.txt**
