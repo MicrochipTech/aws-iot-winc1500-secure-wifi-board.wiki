@@ -6,7 +6,7 @@ To run the demo, below steps are include:
 * Control and Monitor the Secure WiFi Board Using Voice Commands With Your Echo Dot
 
 # Create User Account and Configure the Board 
-1. Open command prompt in Windows, navigate to the directory of the Java PC Application that downloaded from the previous section
+1. Open command prompt in Windows, navigate to the directory of the Java PC Application [secure-wifi-board-java-desktop-app/](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/secure-wifi-board-java-desktop-app)
 
 1. Run the following command:
 Java -jar Secure-WiFi-Board-CognitoUI-1.0-jar-with-dependencies.jar 
