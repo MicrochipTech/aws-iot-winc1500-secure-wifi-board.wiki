@@ -1,4 +1,4 @@
-To run the demo, below steps are include:
+To run the demo with the Java GUI tool, below steps are include:
 * Create User Account and Configure the Board 
 * Network Provision
 * Set up Alexa on Amazon Echo Dot
@@ -6,7 +6,9 @@ To run the demo, below steps are include:
 * Control and Monitor the Secure WiFi Board Using Voice Commands With Your Echo Dot
 
 # Create User Account and Configure the Board 
-1. Open command prompt in Windows, navigate to the directory of the Java PC Application [secure-wifi-board-java-desktop-app/](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/secure-wifi-board-java-desktop-app)
+1. Download this project to your computer
+
+1. Open command prompt in Windows, navigate to the directory of this project 
 
 1. Run the following command:
 Java -jar Secure-WiFi-Board-CognitoUI-1.0-jar-with-dependencies.jar 

@@ -1,21 +1,7 @@
-You need to install below software/ tools before perform any configuration:
-
-# **Atmel Studio 7**
-Atmel Studio 7 is need to be installed to compile the firmware project files in folder mcu-firmware/
-The installation file can be downloaded from below:
-http://www.microchip.com/mplab/avr-support/atmel-studio-7
-
-# **SAM-BA V2.18**
-This is a GUI tool to program the firmware to the board through USB port.
-PC need to install SAM-BA V2.18 (boot-loader GUI tool) to program firmware with boot-loader. The installation file can be download from below URL: https://www.microchip.com/developmenttools/ProductDetails/atmel%20sam-ba%20in-system%20programmer
-
-After install SAM-BA V2.18, you need to configure the GUI by below steps to make it work with the WINC1500 Secure Wi-Fi Board:
-
-1. Cope the folder [saml21_wsenbrd](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/sam-ba)\ to C:\Program Files (x86)\Atmel\sam-ba_2.18\tcl_lib
-
-1. rename the boards.tcl to boards_old.tcl in C:\Program Files (x86)\Atmel\sam-ba_2.18\tcl_lib
-
-1. copy boards.tcl in folder [sam-ba](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/sam-ba) to C:\Program Files (x86)\Atmel\sam-ba_2.18\tcl_lib
+You need to install below software/ tools to run the Java GUI
+* Java
+* Python 3.6.x
+* Python Packages
 
 # **Java**
 
