@@ -5,5 +5,5 @@ The files in this project are the Java GUI tools and python scripts that work wi
 Application firmware and boot-loader are programmed to the board for Master Conference 2018 by default. The board is provisioned to Microchip AWS IoT account and able to work with "Microchip Sensor Board" Alexa skill.
 
 
-![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/014-demo-application-pic.png)
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/blob/master/doc/wiki-images/014-demo-application-pic.png)
 
