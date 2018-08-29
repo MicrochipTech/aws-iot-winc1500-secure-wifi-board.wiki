@@ -40,7 +40,7 @@ click the Window logo key -> type “System” and enter to it -> Advanced syste
 
 # **Python Packages**
 You will be using the Python package manager (pip) to install the required packages used in this guide.
-Locate requirements.txt in the directory [ProvisionScripts](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/ProvisionScripts).
+Locate requirements.txt in the directory [ProvisionScripts](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board).
 Open the start menu (bottom left window) and search for 'cmd'
 Right-click on 'Command Prompt (CMD)' and select 'Run as Administrator' \
 ![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/blob/master/doc/wiki-images/035-software-installation-pic-6.png)
