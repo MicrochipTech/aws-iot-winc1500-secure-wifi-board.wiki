@@ -48,7 +48,7 @@ Note: A thing is a representation of a specific device in AWS IoT. Thing ID is t
 
 # Network Provision
 To set the Secure Wi-Fi board to connect to the Access Point, user can connect the secure Wi-Fi board to PC with USB port, and run below python scripts: \
-**kit_set_wifi.py —ssid wifi-name —password wifi-password** \
+**python kit_set_wifi.py —-ssid wifi-name —-password wifi-password** \
 Where wifi-name = SSID and wifi-password = PASSWORD of your Wi-Fi access point. \
 Access Point need to operate in WPA2 personal security mode \
 When the network provisioning is done, LD2 on the board blinks red. The board needs to be rebooted for the new Wi-Fi settings to take effect.
